@@ -84,6 +84,7 @@ footer .priv p{padding:.35rem 0 0;max-width:42em}
 /* Heads-up when someone calls outside business hours */
 .heads{width:min(30rem,calc(100vw - 2rem));padding:1.5rem;border:0;border-radius:min(var(--r,4px),16px);background:#fff;color:var(--ink)}
 .heads::backdrop{background:rgba(0,0,0,.6)}
+.heads h2:focus{outline:0}
 .heads h2{font-size:1.625rem;line-height:1.2}
 .heads p{margin-top:.75rem}
 .heads .go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
@@ -113,8 +114,8 @@ footer .priv p{padding:.35rem 0 0;max-width:42em}
 </main>
 <footer><div class="in"><p>Ideal Barbershop, 426 Southwest Dr, Jonesboro, AR 72401</p><p class="small">Student concept, not affiliated with or approved by the business.</p><p class="small">Photos and reviews are from the Google listing.</p><details class="priv"><summary>Privacy</summary><p>This site has no cookies, forms or visitor tracking, and it doesn't store anything about you. If you tap Show the map, the map comes from Google, which can see your IP address and may set its own cookies. The company that hosts this site may keep basic visit logs.</p></details></div></footer>
 <nav class="bar" aria-label="Contact"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;destination_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Directions</a><a class="btn two" href="tel:+18702036127">Call</a></nav>
-<dialog class="heads" id="heads" aria-labelledby="heads-t" aria-describedby="heads-w"><h2 id="heads-t">We might be closed</h2><p id="heads-w"></p><div class="go"><a class="btn" href="tel:+18702036127">Call anyway</a><button class="btn later" type="button">Not now</button></div></dialog>
-<dialog class="heads" id="maps" aria-labelledby="maps-t"><h2 id="maps-t">Pick your map app</h2><div class="go"><a class="btn" id="apple" href="https://maps.apple.com/?daddr=426%20Southwest%20Dr%2C%20Jonesboro%2C%20AR%2072401">Apple Maps</a><a class="btn" id="google" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;destination_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Google Maps</a><button class="btn later" type="button">Not now</button></div></dialog>
+<dialog class="heads" id="heads" aria-labelledby="heads-t" aria-describedby="heads-w"><h2 id="heads-t" tabindex="-1" autofocus>We might be closed</h2><p id="heads-w"></p><div class="go"><a class="btn" href="tel:+18702036127">Call anyway</a><button class="btn later" type="button">Not now</button></div></dialog>
+<dialog class="heads" id="maps" aria-labelledby="maps-t"><h2 id="maps-t" tabindex="-1" autofocus>Pick your map app</h2><div class="go"><a class="btn" id="apple" href="https://maps.apple.com/?daddr=426%20Southwest%20Dr%2C%20Jonesboro%2C%20AR%2072401">Apple Maps</a><a class="btn" id="google" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;destination_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Google Maps</a><button class="btn later" type="button">Not now</button></div></dialog>
 <script>
 // Shop time, whatever time zone the visitor is in. Times are minutes after midnight.
 function hours(){
