@@ -81,6 +81,14 @@ footer .priv p{padding:.35rem 0 0;max-width:42em}
 .who{display:block;font:650 1.0625rem/1.4 var(--text);margin-top:.6rem;letter-spacing:0}
 .fb{display:inline-block;font-weight:700;border:2px solid currentColor;border-radius:var(--r,4px);padding:.55rem 1.1rem;margin:0 0 1.5rem;text-decoration:none}
 .fb:hover{text-decoration:underline;text-underline-offset:.2em}
+/* Heads-up when someone calls outside business hours */
+.heads{width:min(30rem,calc(100vw - 2rem));padding:1.5rem;border:0;border-radius:min(var(--r,4px),16px);background:#fff;color:var(--ink)}
+.heads::backdrop{background:rgba(0,0,0,.6)}
+.heads h2{font-size:1.625rem;line-height:1.2}
+.heads p{margin-top:.75rem}
+.heads .go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.heads .btn{flex:1 1 10rem;font-family:inherit;font-size:1.1875rem;line-height:1.25;padding:.8rem 1rem;cursor:pointer}
+.heads .later{background:transparent;border-color:currentColor;color:inherit}
 </style>
 </head>
 <body>
@@ -91,36 +99,53 @@ footer .priv p{padding:.35rem 0 0;max-width:42em}
  <div class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;destination_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Get directions</a><a class="btn two" href="tel:+18702036127">Call 870-203-6127</a></div></div><div class="pole"></div></header>
 <main>
 <div class="night"><img src="photos/storefront-night.jpg" width="1211" height="740" alt="The shop at night, with a red neon Barber Shop sign and barber poles in the window"></div>
-<section class="when"><div class="in"><div><h2>Come on in</h2><p>Walk in any time the shop is open. Saturday starts at 7:00 and ends at 1:00, so come early.</p><p class="cash">Cash or checks only</p><p>If you want to know how long the wait is, call first.</p><address>426 Southwest Dr<br>Jonesboro, AR 72401<br><a href="tel:+18702036127">870-203-6127</a></address>
-<a class="fb" href="https://www.facebook.com/p/Ideal-Barbershop-100071304522806/">See them on Facebook</a></div><table><tbody><tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr><tr data-d="2"><th scope="row">Tuesday</th><td>8:00 to 5:00</td></tr><tr data-d="3"><th scope="row">Wednesday</th><td>8:00 to 5:00</td></tr><tr data-d="4"><th scope="row">Thursday</th><td>8:00 to 5:00</td></tr><tr data-d="5"><th scope="row">Friday</th><td>8:00 to 5:00</td></tr><tr data-d="6"><th scope="row">Saturday</th><td>7:00 to 1:00</td></tr><tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table></div></section>
+<section class="when"><div class="in"><div><h2>Come on in</h2><p>Walk in any time we're open. On Saturday we open at 7:00 and close at 1:00, so come early.</p><p class="cash">Cash or checks only</p><p>If you want to know how long the wait is, call us first.</p><address>426 Southwest Dr<br>Jonesboro, AR 72401<br><a href="tel:+18702036127">870-203-6127</a></address>
+<a class="fb" href="https://www.facebook.com/p/Ideal-Barbershop-100071304522806/">See us on Facebook</a></div><table><tbody><tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr><tr data-d="2"><th scope="row">Tuesday</th><td>8:00 to 5:00</td></tr><tr data-d="3"><th scope="row">Wednesday</th><td>8:00 to 5:00</td></tr><tr data-d="4"><th scope="row">Thursday</th><td>8:00 to 5:00</td></tr><tr data-d="5"><th scope="row">Friday</th><td>8:00 to 5:00</td></tr><tr data-d="6"><th scope="row">Saturday</th><td>7:00 to 1:00</td></tr><tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table></div></section>
 <section class="said"><div class="in"><blockquote class="first">“It's almost like stepping back in time where getting a high quality extremely well done hair cut was the standard not the exception.”<span class="who">Eric B.</span></blockquote><blockquote>“The prices are fair, the fade and blend are always done properly, and the overall experience is excellent.”<span class="who">Rolf</span></blockquote><blockquote>“I keep whats left of my hair in a military style haircut and you would be surprised how many people can mess that up. Not here though.”<span class="who">Jeff W.</span></blockquote>
 <p class="small" style="margin-top:2rem">From three customers' Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;query_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Read all of them on Google</a></p></div></section>
 <section class="cuts" style="padding-top:0"><div class="in"><h2>An old-school shop since 1963</h2><div class="pair" style="margin:1.5rem 0 3rem"><img src="photos/barber-pole.jpg" width="911" height="908" alt="The striped barber pole by the door" loading="lazy"><img src="photos/aftershave.jpg" width="1211" height="908" alt="Bottles of hair tonic and aftershave on a shelf" loading="lazy"></div><h2>What to ask for</h2><ul>
- <li><b>Regular haircut</b><span>Say how much you want off, or show the barber a photo of a cut you liked.</span></li>
- <li><b>Fade</b><span>Say how high you want it and how short at the bottom. If you know your guard number, even better.</span></li>
- <li><b>Military cut</b><span>Say which branch or which regulation you need to meet.</span></li>
- <li><b>Kids</b><span>Customers bring their sons and grandsons here.</span></li></ul>
- <p class="small">Call for today's prices.</p></div></section>
+ <li><b>Regular haircut</b><span>Tell us how much you want off, or show us a photo of a cut you liked.</span></li>
+ <li><b>Fade</b><span>Tell us how high you want it and how short at the bottom. If you know your guard number, even better.</span></li>
+ <li><b>Military cut</b><span>Tell us which branch or which regulation you need to meet.</span></li>
+ <li><b>Kids</b><span>Our customers bring their sons and grandsons here.</span></li></ul>
+ <p class="small">Call us for today's prices.</p></div></section>
 <section style="padding-top:0"><div class="in"><div class="map" data-title="Map to 426 Southwest Dr, Jonesboro" data-map="https://www.google.com/maps?q=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;z=15&amp;output=embed"><button class="showmap" type="button">Show the map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;query_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Open in Google Maps</a></div></div></section>
 </main>
 <footer><div class="in"><p>Ideal Barbershop, 426 Southwest Dr, Jonesboro, AR 72401</p><p class="small">Student concept, not affiliated with or approved by the business.</p><p class="small">Photos and reviews are from the Google listing.</p><details class="priv"><summary>Privacy</summary><p>This site has no cookies, forms or visitor tracking, and it doesn't store anything about you. If you tap Show the map, the map comes from Google, which can see your IP address and may set its own cookies. The company that hosts this site may keep basic visit logs.</p></details></div></footer>
 <nav class="bar" aria-label="Contact"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;destination_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Directions</a><a class="btn two" href="tel:+18702036127">Call</a></nav>
+<dialog class="heads" id="heads" aria-labelledby="heads-t" aria-describedby="heads-w"><h2 id="heads-t">We might be closed</h2><p id="heads-w"></p><div class="go"><a class="btn" href="tel:+18702036127">Call anyway</a><button class="btn later" type="button">Not now</button></div></dialog>
 <script>
 // Shop time, whatever time zone the visitor is in. Times are minutes after midnight.
-(function(){
+function hours(){
  var H=[null,null,[480,1020],[480,1020],[480,1020],[480,1020],[420,780]],NAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
  function t(m){var h=Math.floor(m/60),n=m%60;return m===720?'noon':((h%12)||12)+':'+(n<10?'0':'')+n+(h<12?' am':' pm')}
  var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
  var d=NAMES.indexOf(p.weekday),m=+p.hour*60+ +p.minute,md=p.month+'/'+p.day,s,i;
- var row=document.querySelector('[data-d="'+d+'"]');if(row)row.classList.add('now');
  var holiday=['1/1','7/4','12/24','12/25'].indexOf(md)>=0||(p.month==='11'&&d===4&&+p.day>=22&&+p.day<=28);
- if(holiday)s='It\'s a holiday. Call to check today\'s hours.';
- else if(H[d]&&m>=H[d][0]&&m<H[d][1])s='Open now until '+t(H[d][1])+'.';
- else if(H[d]&&m<H[d][0])s='Closed right now. Opens at '+t(H[d][0])+' today.';
- else for(i=1;i<8;i++){var n=(d+i)%7;if(H[n]){s='Closed right now. Opens '+(i===1?'tomorrow':NAMES[n])+' at '+t(H[n][0])+'.';break}}
- document.querySelectorAll('.status').forEach(function(e){e.textContent=s});
+ if(holiday)return {day:d,open:false,text:'It\'s a holiday. Call us to check today\'s hours.',why:'It\'s a holiday, so our hours may be different today.'};
+ if(H[d]&&m>=H[d][0]&&m<H[d][1])return {day:d,open:true,text:'Open now until '+t(H[d][1])+'.'};
+ if(H[d]&&m<H[d][0])s='We open at '+t(H[d][0])+' today.';
+ else for(i=1;i<8;i++){var n=(d+i)%7;if(H[n]){s='We open '+(i===1?'tomorrow':NAMES[n])+' at '+t(H[n][0])+'.';break}}
+ return {day:d,open:false,text:'We\'re closed right now. '+s,why:s};
+}
+(function(){
+ var h=hours(),row=document.querySelector('[data-d="'+h.day+'"]');if(row)row.classList.add('now');
+ document.querySelector('.status').textContent=h.text;
 })();
 
+// Outside business hours, give people a heads-up before the call goes through
+(function(){
+ var box=document.getElementById('heads');if(!box.showModal)return;
+ document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href^="tel:"]');if(!a||box.contains(a))return;
+  var h=hours();if(h.open)return;
+  e.preventDefault();document.getElementById('heads-w').textContent=h.why;box.showModal();
+ });
+ box.addEventListener('click',function(e){
+  var r=box.getBoundingClientRect(),out=e.target===box&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom);
+  if(out||e.target.closest('.btn'))box.close();
+ });
+})();
 // Nothing loads from Google until someone asks for the map
 document.querySelector('.showmap').addEventListener('click',function(){
  var f=document.createElement('iframe'),m=this.parentNode;f.title=m.dataset.title;f.src=m.dataset.map;m.appendChild(f);f.tabIndex=-1;f.focus();
