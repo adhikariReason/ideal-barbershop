@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ideal Barbershop, Jonesboro (concept demo)</title>
+<meta name="description" content="Concept website for a barbershop in Jonesboro, Arkansas. Not the official site.">
+<style>
+@font-face{font-family:"Alfa Slab";src:url(fonts/alfa-slab.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(fonts/public-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.1875rem/1.55 var(--text);overflow-wrap:break-word}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+h1,h2{font-family:var(--head);line-height:1.05}
+h2{font-size:clamp(1.875rem,4.4vw,3rem)}
+.in{max-width:1080px;margin:0 auto;padding-inline:clamp(1.125rem,4vw,2.5rem)}
+.note{background:#1b1b1f;color:#fff;font-size:.9375rem;padding:.5rem 0}
+section{padding-block:clamp(2.75rem,6.5vw,5rem)}
+.btn{display:inline-block;text-decoration:none;text-align:center;font-weight:750;font-size:1.25rem;line-height:1.25;padding:.9rem 1.5rem;border-radius:var(--r,4px);border:3px solid var(--callbg);background:var(--callbg);color:var(--callink)}
+.btn.two{background:transparent;border-color:currentColor;color:inherit}
+.btn:hover{text-decoration:underline;text-underline-offset:.2em}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+address{font-style:normal;font-weight:650;font-size:1.3125rem;line-height:1.4;margin:1rem 0 1.5rem}
+table{border-collapse:collapse;width:100%;max-width:26rem}
+th,td{text-align:left;font-weight:400;padding:.45rem 0;border-bottom:1px solid var(--line)}
+td{text-align:right;font-variant-numeric:tabular-nums}
+.now th,.now td{font-weight:750}
+.small{font-size:1rem;margin-top:.9rem}
+.find{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem 3.5rem}
+.map{position:relative;min-height:24rem;display:grid;place-items:center;text-align:center;padding:1.5rem;background:var(--mapbg)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:1.1875rem;padding:1rem 0}
+details p{padding-bottom:1.25rem;max-width:38em}
+.faq{margin-top:1.25rem;border-top:3px solid var(--ink)}
+footer{background:var(--foot);color:#fff;padding-block:2rem}
+.bar{display:none}
+@media(max-width:760px){
+ .find{grid-template-columns:1fr}.map{min-height:19rem}
+ .bar{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:1.5fr 1fr;gap:.6rem;background:var(--foot);color:#fff;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom))}
+ .bar .btn{padding:.7rem .4rem;font-size:1.125rem}
+ body{padding-bottom:4.75rem}
+}
+
+:root{--bg:#fff;--ink:#1a2338;--head:"Alfa Slab",Georgia,serif;--text:"Public Sans",Arial,sans-serif;--focus:#0a63c9;--line:#c3cad8;--mapbg:#e2e7ef;--foot:#1a2338;--callbg:#a51c2b;--callink:#fff;--r:0}
+h1,h2{font-weight:400;color:#a51c2b}
+h2{color:var(--ink)}
+.front{display:grid;grid-template-columns:clamp(1.5rem,7vw,5.5rem) 1fr clamp(1.5rem,7vw,5.5rem);border-bottom:10px solid var(--ink)}
+.pole{background:repeating-linear-gradient(-45deg,#f8e4d0 0 22px,#a51c2b 22px 44px,#f8e4d0 44px 66px,#1d2f57 66px 88px);border-inline:4px solid var(--ink)}
+.glass{text-align:center;padding:clamp(2.25rem,6vw,4.5rem) clamp(1rem,4vw,3rem)}
+h1{font-size:clamp(2.5rem,9vw,7rem);line-height:.98}
+.sign{font:400 clamp(1.25rem,3.6vw,2.5rem)/1.15 var(--head);margin-top:clamp(1.25rem,3vw,2.25rem)}
+.status{margin-top:1.1rem;font-size:1.25rem;font-weight:650}
+.glass .acts{justify-content:center}
+.night{background:#0d0a09}.night img{display:block;width:100%;height:auto;max-height:44rem;object-fit:cover}
+.when .cash{font:400 1.625rem/1.2 var(--head);color:#a51c2b}
+.pair{display:grid;grid-template-columns:1fr 1.33fr;gap:1rem;margin-top:2.5rem}.pair img{width:100%;height:100%;object-fit:cover}
+.when{background:#f8e4d0}
+.when .in{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3.5rem;align-items:start}
+.when table{max-width:none;font-size:1.3125rem}.when tr.now{color:#a51c2b}
+.when p{margin-top:1rem;max-width:26em}
+.said blockquote{font-size:1.375rem;line-height:1.45;max-width:30em}
+.said blockquote+blockquote{margin-top:2rem;padding-top:2rem;border-top:1px solid var(--line)}
+.said .first{font:400 clamp(1.5rem,3.9vw,2.75rem)/1.2 var(--head);max-width:none}
+.cuts li{padding:.9rem 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:14rem 1fr;gap:.25rem 2rem}
+.cuts b{font:400 1.375rem/1.25 var(--head)}
+.cuts ul{margin-top:1.25rem;border-top:3px solid var(--ink)}
+@media(max-width:760px){.glass .acts{display:none}.when .in,.cuts li{grid-template-columns:1fr}.cuts ul{margin-top:1rem}.when table{font-size:1.1875rem}}
+/* Map loads only on request, and the privacy note stays folded in the footer */
+.map{align-content:center;gap:.9rem}
+.showmap{font-family:inherit;font-weight:700;font-size:1.125rem;line-height:1.25;color:inherit;background:#fff;border:2px solid currentColor;border-radius:var(--r,4px);padding:.75rem 1.25rem;cursor:pointer}
+footer .priv{margin:.75rem 0 0;border:0;font-size:1rem}
+footer .priv summary{display:inline-block;list-style:none;font-size:1rem;font-weight:400;padding:.35rem 0;text-decoration:underline;text-underline-offset:.2em}
+footer .priv summary::-webkit-details-marker{display:none}
+footer .priv p{padding:.35rem 0 0;max-width:42em}
+.who{display:block;font:650 1.0625rem/1.4 var(--text);margin-top:.6rem;letter-spacing:0}
+.fb{display:inline-block;font-weight:700;border:2px solid currentColor;border-radius:var(--r,4px);padding:.55rem 1.1rem;margin:0 0 1.5rem;text-decoration:none}
+.fb:hover{text-decoration:underline;text-underline-offset:.2em}
+</style>
+</head>
+<body>
+<div class="note"><div class="in">Concept demo for a portfolio. This is not the official website.</div></div>
+<header class="front"><div class="pole"></div><div class="glass">
+ <h1>Ideal Barbershop</h1><p class="sign">No appointments necessary</p>
+ <p class="status">Tuesday to Friday 8:00 to 5:00, Saturday 7:00 to 1:00.</p>
+ <div class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;destination_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Get directions</a><a class="btn two" href="tel:+18702036127">Call 870-203-6127</a></div></div><div class="pole"></div></header>
+<main>
+<div class="night"><img src="photos/storefront-night.jpg" width="1211" height="740" alt="The shop at night, with a red neon Barber Shop sign and barber poles in the window"></div>
+<section class="when"><div class="in"><div><h2>Come on in</h2><p>Walk in any time the shop is open. Saturday starts at 7:00 and ends at 1:00, so come early.</p><p class="cash">Cash or checks only</p><p>If you want to know how long the wait is, call first.</p><address>426 Southwest Dr<br>Jonesboro, AR 72401<br><a href="tel:+18702036127">870-203-6127</a></address>
+<a class="fb" href="https://www.facebook.com/p/Ideal-Barbershop-100071304522806/">See them on Facebook</a></div><table><tbody><tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr><tr data-d="2"><th scope="row">Tuesday</th><td>8:00 to 5:00</td></tr><tr data-d="3"><th scope="row">Wednesday</th><td>8:00 to 5:00</td></tr><tr data-d="4"><th scope="row">Thursday</th><td>8:00 to 5:00</td></tr><tr data-d="5"><th scope="row">Friday</th><td>8:00 to 5:00</td></tr><tr data-d="6"><th scope="row">Saturday</th><td>7:00 to 1:00</td></tr><tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table></div></section>
+<section class="said"><div class="in"><blockquote class="first">“It's almost like stepping back in time where getting a high quality extremely well done hair cut was the standard not the exception.”<span class="who">Eric B.</span></blockquote><blockquote>“The prices are fair, the fade and blend are always done properly, and the overall experience is excellent.”<span class="who">Rolf</span></blockquote><blockquote>“I keep whats left of my hair in a military style haircut and you would be surprised how many people can mess that up. Not here though.”<span class="who">Jeff W.</span></blockquote>
+<p class="small" style="margin-top:2rem">From three customers' Google reviews. <a href="https://www.google.com/maps/search/?api=1&amp;query=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;query_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Read all of them on Google</a></p></div></section>
+<section class="cuts" style="padding-top:0"><div class="in"><h2>An old-school shop since 1963</h2><div class="pair" style="margin:1.5rem 0 3rem"><img src="photos/barber-pole.jpg" width="911" height="908" alt="The striped barber pole by the door" loading="lazy"><img src="photos/aftershave.jpg" width="1211" height="908" alt="Bottles of hair tonic and aftershave on a shelf" loading="lazy"></div><h2>What to ask for</h2><ul>
+ <li><b>Regular haircut</b><span>Say how much you want off, or show the barber a photo of a cut you liked.</span></li>
+ <li><b>Fade</b><span>Say how high you want it and how short at the bottom. If you know your guard number, even better.</span></li>
+ <li><b>Military cut</b><span>Say which branch or which regulation you need to meet.</span></li>
+ <li><b>Kids</b><span>Customers bring their sons and grandsons here.</span></li></ul>
+ <p class="small">Call for today's prices.</p></div></section>
+<section style="padding-top:0"><div class="in"><div class="map" data-title="Map to 426 Southwest Dr, Jonesboro" data-map="https://www.google.com/maps?q=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;z=15&amp;output=embed"><button class="showmap" type="button">Show the map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;query_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Open in Google Maps</a></div></div></section>
+</main>
+<footer><div class="in"><p>Ideal Barbershop, 426 Southwest Dr, Jonesboro, AR 72401</p><p class="small">Student concept, not affiliated with or approved by the business.</p><p class="small">Photos and reviews are from the Google listing.</p><details class="priv"><summary>Privacy</summary><p>This site has no cookies, forms or visitor tracking, and it doesn't store anything about you. If you tap Show the map, the map comes from Google, which can see your IP address and may set its own cookies. The company that hosts this site may keep basic visit logs.</p></details></div></footer>
+<nav class="bar" aria-label="Contact"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ideal+Barbershop+426+Southwest+Dr%2C+Jonesboro%2C+AR+72401&amp;destination_place_id=ChIJgR6_INEu1IcRV5m0De30KWQ">Directions</a><a class="btn two" href="tel:+18702036127">Call</a></nav>
+<script>
+// Shop time, whatever time zone the visitor is in. Times are minutes after midnight.
+(function(){
+ var H=[null,null,[480,1020],[480,1020],[480,1020],[480,1020],[420,780]],NAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ function t(m){var h=Math.floor(m/60),n=m%60;return m===720?'noon':((h%12)||12)+':'+(n<10?'0':'')+n+(h<12?' am':' pm')}
+ var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var d=NAMES.indexOf(p.weekday),m=+p.hour*60+ +p.minute,md=p.month+'/'+p.day,s,i;
+ var row=document.querySelector('[data-d="'+d+'"]');if(row)row.classList.add('now');
+ var holiday=['1/1','7/4','12/24','12/25'].indexOf(md)>=0||(p.month==='11'&&d===4&&+p.day>=22&&+p.day<=28);
+ if(holiday)s='It\'s a holiday. Call to check today\'s hours.';
+ else if(H[d]&&m>=H[d][0]&&m<H[d][1])s='Open now until '+t(H[d][1])+'.';
+ else if(H[d]&&m<H[d][0])s='Closed right now. Opens at '+t(H[d][0])+' today.';
+ else for(i=1;i<8;i++){var n=(d+i)%7;if(H[n]){s='Closed right now. Opens '+(i===1?'tomorrow':NAMES[n])+' at '+t(H[n][0])+'.';break}}
+ document.querySelectorAll('.status').forEach(function(e){e.textContent=s});
+})();
+
+// Nothing loads from Google until someone asks for the map
+document.querySelector('.showmap').addEventListener('click',function(){
+ var f=document.createElement('iframe'),m=this.parentNode;f.title=m.dataset.title;f.src=m.dataset.map;m.appendChild(f);f.tabIndex=-1;f.focus();
+});
+</script>
+</body>
+</html>
